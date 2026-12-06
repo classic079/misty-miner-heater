@@ -1,0 +1,15 @@
+# Secrets and local env — never commit these
+secrets.yaml
+.env
+.env.*
+!.env.example
+
+# Build / tool caches
+__pycache__/
+*.pyc
+.esphome/
+.venv/
+venv/
+node_modules/
+dist/
+.DS_Store
